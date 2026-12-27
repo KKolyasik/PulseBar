@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+.swiftpm/
+.local-checks/
+dist/
+xcuserdata/
+.venv/
+__pycache__/
+*.dmg
+*.dSYM/
+*.xcuserstate
